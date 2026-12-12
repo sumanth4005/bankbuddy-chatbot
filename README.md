@@ -4,7 +4,7 @@ A retrieval-augmented generation (RAG) chatbot that answers common banking custo
 
 **🔗 Live demo:** [Try BankBuddy on Streamlit](https://bankbuddy-chatbot.streamlit.app)
 
-> The FAQ categories are modeled on the kinds of questions I handled in banking customer service. All fees, limits, and phone numbers are fictional demo values.
+> The FAQ categories are modeled on common retail-banking customer questions (lost cards, fees, transfers, disputes). All fees, limits, and phone numbers are fictional demo values.
 
 ---
 
